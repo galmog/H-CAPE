@@ -1,6 +1,6 @@
 # H-CAPE: Hierarchical Part Correspondence for Category-Agnostic Pose Estimation
 
-> <a **H-CAPE: Hierarchical Part Correspondence for Category-Agnostic Pose Estimation**</a>
+> **H-CAPE: Hierarchical Part Correspondence for Category-Agnostic Pose Estimation**
 >
 > Boaz Taitler, Gal Almog, Omri Dan, Nadav Magal
 >
@@ -9,7 +9,7 @@
 <p>
     <img src="docs/teaser.png" width="800px"/>  
     <br/>
-    H-CAPE decomposes keypoint detection into three sequential stages. (1)*Part segmentation*: the query image is automatically decomposed into labeled part crops; support images are assumed to carry equivalent part annotations. (2)*Part alignment*: each query part is matched to its $K$ most similar support parts of the same category using embedding similarity. (3) Keypoint localization*: for each matched support part, a correspondence model produces a heatmap over the query part; heatmaps from all $K$ matches are aggregated to predict the final keypoint location.
+    H-CAPE decomposes keypoint detection into three sequential stages. (1)<i>Part segmentation</i>: the query image is automatically decomposed into labeled part crops; support images are assumed to carry equivalent part annotations. (2)<i>Part alignment</i>: each query part is matched to its K most similar support parts of the same category using embedding similarity. (3) <i>Keypoint localization</i>: for each matched support part, a correspondence model produces a heatmap over the query part; heatmaps from all $K$ matches are aggregated to predict the final keypoint location.
 </p>
 
 Code and data will be released soon!
